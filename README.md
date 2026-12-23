@@ -19,7 +19,7 @@ https://res.cloudinary.com/dzobi6ntc/image/upload/v1721110309/mockup2_kouuga.jpg
 Клонируйте репозиторий:
 
 bash
-git clone https://github.com/MohIdrees-Mohammadi/Google-places-Api-using-React-Native-Expo.git
+git clone https://github.com/quickstown/Google-places-Api-using-React-Native-Expo.git
 cd repo-name
 Установите зависимости:
 
