@@ -1,51 +1,41 @@
-# Google Places API Autocomplete with React Native Expo
+Автодополнение Google Places API на React Native Expo
+Этот проект демонстрирует использование Google Places API для функции автодополнения в приложении на React Native, созданном с помощью Expo.
 
-This project demonstrates the use of the Google Places API for autocomplete functionality in a React Native application built with Expo.
+https://res.cloudinary.com/dzobi6ntc/image/upload/v1721110309/mockup2_kouuga.jpg
 
-![App Screenshot](https://res.cloudinary.com/dzobi6ntc/image/upload/v1721110309/mockup2_kouuga.jpg)
+Возможности
+Поиск с автодополнением с использованием Google Places API
 
-## Features
+Стилизованные поля ввода с обработкой состояния фокуса
 
-- Autocomplete search using the Google Places API
-- Styled input fields with focus state handling
-- Background image and custom styles
+Фоновое изображение и пользовательские стили
 
-## Prerequisites
+Предварительные требования
+Установленные Node.js и npm
 
-- Node.js and npm installed
-- Google API Key (you need to generate your own key from the [Google Cloud Console](https://console.cloud.google.com/))
+Ключ Google API (вам нужно сгенерировать собственный ключ в Google Cloud Console)
 
-## Installation
+Установка
+Клонируйте репозиторий:
 
-1. Clone the repository:
+bash
+git clone https://github.com/MohIdrees-Mohammadi/Google-places-Api-using-React-Native-Expo.git
+cd repo-name
+Установите зависимости:
 
-    ```bash
-    git clone https://github.com/MohIdrees-Mohammadi/Google-places-Api-using-React-Native-Expo.git
-    cd repo-name
-    ```
+bash
+npm install
+Создайте файл .env в корне проекта и добавьте свой ключ Google API:
 
-2. Install dependencies:
+text
+API_KEY=your-google-api-key
+Запуск приложения
+Запустите сервер разработки Expo:
 
-    ```bash
-    npm install
-    ```
+npm start
 
-3. Create a `.env` file in the root of the project and add your Google API Key:
+Отсканируйте QR-код с помощью приложения Expo Go на мобильном устройстве или используйте эмулятор для запуска приложения.
 
-    ```
-    API_KEY=your-google-api-key
-    ```
+Использование
+Приложение содержит поле поиска, работающее на базе Google Places API. Вводите текст в поле ввода, чтобы получать подсказки автодополнения для мест. При выборе подсказки адрес будет выведен в консоль.
 
-## Running the App
-
-Start the Expo development server:
-
-
-    npm start
-   
-
-Scan the QR code with the Expo Go app on your mobile device, or use an emulator to run the app.
-
-## Usage
-
-The app contains a search input field powered by the Google Places API. Type in the input field to get autocomplete suggestions for places. When you select a suggestion, the address will be logged to the console.
